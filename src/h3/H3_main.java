@@ -4,13 +4,13 @@ public class H3_main {
 
 	public static void main(String[] args)
 	{
-		
+		/*
 		int[] x = {1,2,3};
 		int[] y = {3,1,2};
 		
 		boolean ergebnis = compareArraysVal(x, y);
 		//System.out.print(ergebnis);
-		
+		*/
 		
 	}
 	
